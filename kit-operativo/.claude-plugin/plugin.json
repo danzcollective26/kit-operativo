@@ -1,0 +1,8 @@
+{
+  "name": "kit-operativo",
+  "displayName": "Kit operativo (plantilla de configuración)",
+  "version": "0.1.0",
+  "description": "Replica en cualquier cuenta de Claude una configuración de trabajo probada: pautas fijas, conectores recomendados con alternativas, registro de decisiones y arranque de proyectos nuevos a partir de una plantilla con variables.",
+  "author": { "name": "{{AUTOR}}" },
+  "license": "Proprietary"
+}

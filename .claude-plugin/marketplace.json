@@ -1,0 +1,11 @@
+{
+  "name": "kit-operativo",
+  "owner": { "name": "danzcollective26" },
+  "plugins": [
+    {
+      "name": "kit-operativo",
+      "source": "./kit-operativo",
+      "description": "Plantilla para replicar una configuración de Claude: pautas, conectores con alternativas y registro de decisiones."
+    }
+  ]
+}
