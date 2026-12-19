@@ -7,6 +7,7 @@ Objetivo: dejar el proyecto nuevo funcionando igual que el original, cambiando s
 
 ## Pasos
 
+0. **Perfil.** Pregunta a qué se dedica la persona y elige perfil: general, juego de cartas o moda (`references/perfil-moda.md`). Usa los conectores del perfil además del núcleo.
 1. **Variables.** Pregunta en un solo mensaje las variables de `references/variables.md` que no conozcas. Si el usuario no sabe alguna, deja el valor por defecto indicado y sigue.
 2. **Conectores.** Lista los conectores que tiene el usuario (herramienta de listar conectores si existe) y compáralos con `references/conectores.md`:
    - Marca cada uno como ✅ conectado, ⚠️ instalado pero sin conectar / caducado, ❌ falta.
